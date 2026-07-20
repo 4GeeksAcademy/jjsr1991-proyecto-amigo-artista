@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page oficial de Isaac Bolivar: conoce su historia, trayectoria y próximas presentaciones.">
+    <title>Isaac Bolivar | Landing Oficial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Isaac Bolivar",
+            "jobTitle": "Artista independiente",
+            "description": "Le gusta la vida",
+            "inLanguage": "es",
+            "url": "https://isaacbolivar.art/",
+            "knowsAbout": [
+                "Música en vivo",
+                "Interpretación escénica",
+                "Composición"
+            ],
+            "event": [
+                {
+                    "@type": "MusicEvent",
+                    "name": "Presentación",
+                    "startDate": "2026-12-24T22:00:00-04:00",
+                    "location": {
+                        "@type": "Place",
+                        "name": "Teresa Carrero",
+                        "address": "Av. Bolivar"
+                    }
+                }
+            ]
+        }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header" id="inicio">
+        <nav class="navbar" aria-label="Navegación principal">
+            <a class="brand" href="#inicio" aria-label="Volver al inicio">Isaac Bolivar</a>
+            <ul class="nav-links">
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#trayectoria">Trayectoria</a></li>
+                <li><a href="#presentaciones">Próximas presentaciones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="section hero" aria-labelledby="hero-title">
+            <div class="content-wrap">
+                <p class="eyebrow">Bienvenida</p>
+                <h1 id="hero-title">Una voz, mil historias y un escenario por conquistar</h1>
+                <p class="lead">
+                    Bienvenidas y bienvenidos al universo creativo de Isaac Bolivar. Esta es una portada
+                    viva: un lugar donde la música, la emoción y cada presentación cuentan un nuevo capítulo.
+                </p>
+                <a class="cta" href="#presentaciones" aria-label="Ir a la sección de próximas presentaciones">Ver próximas fechas</a>
+            </div>
+            <div class="hero-shape" aria-hidden="true"></div>
+        </section>
+
+        <section class="section about" id="sobre-mi" aria-labelledby="about-title">
+            <div class="content-wrap">
+                <p class="eyebrow">Sobre mí</p>
+                <h2 id="about-title">Arte con identidad y corazón</h2>
+                <p>
+                    Soy Isaac Bolivar, artista independiente. Me gusta la vida y llevo esa energía al
+                    escenario para convertir cada show en una experiencia cercana y memorable.
+                </p>
+            </div>
+        </section>
+
+        <section class="section journey" id="trayectoria" aria-labelledby="journey-title">
+            <div class="content-wrap">
+                <p class="eyebrow">Trayectoria</p>
+                <h2 id="journey-title">Un recorrido construido paso a paso</h2>
+                <p>
+                    Desde mis primeras presentaciones en espacios íntimos hasta escenarios de mayor formato,
+                    cada etapa ha aportado una nueva capa a mi estilo. He colaborado con músicos locales,
+                    participado en festivales regionales y consolidado un repertorio propio.
+                </p>
+            </div>
+        </section>
+
+        <section class="section shows" id="presentaciones" aria-labelledby="shows-title">
+            <div class="content-wrap">
+                <p class="eyebrow">Próximas presentaciones</p>
+                <h2 id="shows-title">Fechas para encontrarnos en vivo</h2>
+                <ul class="events" aria-label="Listado de próximas fechas">
+                    <li>
+                        <span class="sr-only">Fecha:</span>
+                        <span class="event-date">24 DIC 2026 · 22:00</span>
+                        <span class="sr-only">Lugar:</span>
+                        <span class="event-place">Presentación · Teresa Carrero, Av. Bolivar</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Pie de página">
+        <p>Isaac Bolivar · Sitio oficial</p>
+    </footer>
+</body>
+</html>
